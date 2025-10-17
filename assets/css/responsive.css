@@ -1,0 +1,271 @@
+/* Big screen :1200px. */
+@media (min-width: 1200px) and (max-width: 1500px) {
+}
+
+/* Normal screen :992px. */
+@media (min-width: 992px) and (max-width: 1200px) {
+	:root {
+		--f18: 16px;
+		--f20: 16px;
+		--f22: 18px;
+		--f24: 20px;
+		--f28: 24px;
+		--f30: 24px;
+		--f32: 26px;
+		--f36: 30px;
+		--f40: 32px;
+		--f48: 48px;
+	}
+	.feedback-blk p {
+		max-width: 770px;
+	}
+
+	.thm_btn {
+		font-size: 22px;
+		padding: 20px 60px;
+	}
+}
+
+/* Tablet screen :768px. */
+@media (min-width: 768px) and (max-width: 991px) {
+	:root {
+		--f18: 16px;
+		--f20: 16px;
+		--f22: 18px;
+		--f24: 20px;
+		--f28: 24px;
+		--f30: 24px;
+		--f32: 26px;
+		--f36: 30px;
+		--f40: 32px;
+		--f48: 48px;
+	}
+	.feedback-blk p {
+		max-width: 770px;
+	}
+
+	.thm_btn {
+		font-size: 22px;
+		padding: 20px 60px;
+	}
+	.feedback-blk p {
+		max-width: 770px;
+	}
+
+	.thm_btn {
+		font-size: 22px;
+		padding: 20px 60px;
+	}
+
+	.menu-area ul {
+		gap: 20px;
+	}
+
+	.menu-area nav ul li a {
+		font-size: 14px;
+	}
+
+	.hero-area {
+		height: 300px;
+	}
+
+	.hero-content {
+		height: 300px;
+	}
+	.svc-content.pl-50 {
+		padding-left: 0;
+	}
+
+	.svc-content p {
+		font-size: 18px;
+	}
+	.footer-mid .row {
+		gap: 40px 0;
+	}
+
+	.footer-content h4 {
+		margin-bottom: 20px;
+	}
+	.radio-blk {
+		margin-bottom: 20px;
+	}
+}
+
+/* small screen :320px. */
+@media (max-width: 767px) {
+	:root {
+		--f18: 16px;
+		--f20: 16px;
+		--f22: 18px;
+		--f24: 20px;
+		--f28: 24px;
+		--f30: 24px;
+		--f32: 26px;
+		--f36: 30px;
+		--f40: 32px;
+		--f48: 48px;
+	}
+	.header-area {
+		padding: 20px 0;
+	}
+	.feedback-blk p {
+		max-width: 770px;
+	}
+
+	.thm_btn {
+		font-size: 22px;
+		padding: 20px 60px;
+	}
+	.feedback-blk p {
+		max-width: 770px;
+		font-size: 14px;
+		line-height: 1.8;
+	}
+
+	.thm_btn {
+		font-size: 16px;
+		padding: 16px 45px;
+	}
+
+	.menu-area ul {
+		gap: 20px;
+	}
+
+	.menu-area nav ul li a {
+		font-size: 14px;
+	}
+
+	.hero-area {
+		height: 230px;
+	}
+
+	.hero-content {
+		height: 230px;
+	}
+	.svc-content.pl-50 {
+		padding-left: 0;
+	}
+
+	.svc-content p {
+		font-size: 15px;
+	}
+	.footer-mid .row {
+		gap: 30px 0;
+	}
+
+	.footer-content h4 {
+		margin-bottom: 12px;
+	}
+	button.fixed-btn {
+		font-size: 20px;
+		font-weight: 400;
+		padding: 12px 32px;
+		right: 26px;
+	}
+	.hero-content h2 {
+		max-width: 140px;
+		font-size: 22px;
+	}
+
+	.Provider-content h1 {
+		font-size: 22px;
+	}
+
+	.Provider-content p {
+		font-size: 15px;
+	}
+
+	.sec-title {
+		margin-bottom: 50px;
+		font-size: 30px;
+	}
+	.svc-content h4 {
+		margin-bottom: 20px;
+		font-size: 18px;
+	}
+
+	.svc-content {
+		text-align: center;
+		margin-top: 28px;
+	}
+
+	.service-area .row {
+		margin-bottom: 40px;
+	}
+
+	.sec-hr {
+		margin-bottom: 50px;
+	}
+	.about-wrp {
+		height: auto;
+		padding: 50px 0;
+	}
+
+	.about-wrp p {
+		font-size: 15px;
+		padding-right: 24px;
+	}
+	.qut {
+		width: 50px;
+		left: 0;
+		top: -28px;
+	}
+	.footer-mid {
+		padding: 40px 0;
+	}
+	.hero-contact-bg {
+		width: 40%;
+	}
+
+	.pool-content h2 {
+		font-size: 22px;
+		padding: 0 10px;
+	}
+	.contact-area {
+		padding: 70px 0;
+	}
+
+	.contact__content {
+		padding: 50px 24px;
+	}
+
+	.contact__content h1 {
+		font-size: 30px;
+		margin-bottom: 20px;
+	}
+
+	.input__blk input {
+		height: 44px;
+	}
+
+	.input__blk input {
+		font-size: 14px;
+	}
+
+	.input__blk textarea {
+		height: 130px;
+		font-size: 14px;
+	}
+
+	.radio-blk ul {
+		font-size: 14px;
+	}
+
+	.radio-blk {
+		margin-bottom: 20px;
+	}
+
+	.dropdown-blk select {
+		font-size: 14px;
+	}
+	.contact-area a.Submit-btn {
+		margin-top: 30px;
+	}
+}
+
+/* Large Mobile screen :480px. */
+@media only screen and (min-width: 480px) and (max-width: 767px) {
+	.container {
+		width: 450px;
+	}
+}

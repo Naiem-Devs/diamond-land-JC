@@ -1,0 +1,622 @@
+/*   Theme default css */
+@import url("https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+/* ======font family=========
+font-family: "Poppins", sans-serif;
+font-family: "Lora", serif;
+*/
+
+:root {
+	--thmColor: #00bbf1;
+	--textColor: #003250;
+
+	--f18: 18px;
+	--f20: 20px;
+	--f22: 22px;
+	--f24: 24px;
+	--f28: 28px;
+	--f30: 30px;
+	--f32: 32px;
+	--f36: 36px;
+	--f40: 40px;
+	--f48: 48px;
+}
+
+body {
+	font-weight: 400;
+	font-size: 16px;
+	margin: 0;
+	padding: 0;
+	font-family: "Poppins", sans-serif;
+	color: var(--textColor);
+}
+
+img {
+	max-width: 100%;
+}
+
+button {
+	cursor: pointer;
+	border: none;
+	padding: 0;
+	background: none;
+}
+
+a:focus,
+button:focus {
+	text-decoration: none;
+	outline: none;
+}
+
+a:focus,
+a:hover {
+	text-decoration: none;
+}
+
+a,
+button {
+	color: inherit;
+	outline: medium none;
+	text-decoration: none;
+}
+
+button:focus,
+input:focus,
+input:focus,
+textarea,
+textarea:focus {
+	outline: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	margin-top: 0px;
+	font-weight: 700;
+}
+
+h1 a,
+h2 a,
+h3 a,
+h4 a,
+h5 a,
+h6 a {
+	color: inherit;
+}
+
+h1 {
+	font-size: 46px;
+}
+
+h2 {
+	font-size: var(--f36);
+}
+
+h3 {
+	font-size: 28px;
+}
+
+h4 {
+	font-size: var(--f24);
+}
+
+h5 {
+	font-size: 18px;
+}
+
+h6 {
+	font-size: 16px;
+}
+
+ul {
+	margin: 0px;
+	padding: 0px;
+}
+
+li {
+	list-style: none;
+}
+
+.container {
+	max-width: 1200px;
+}
+
+.thm_btn {
+	font-size: var(--f36);
+	background: var(--thmColor);
+	color: #fff;
+	font-weight: 700;
+	padding: 23px 99px;
+	text-transform: capitalize;
+	display: inline-block;
+	width: max-content;
+	transition: all 0.3s;
+}
+
+.thm_btn:hover {
+	background: var(--textColor);
+}
+button.fixed-btn {
+	font-weight: 700;
+	color: #fff;
+	font-size: 30px;
+	background: var(--thmColor);
+	position: fixed;
+	right: 43px;
+	z-index: 9;
+	transform: rotate(-90deg); /* ঘোরানো */
+	transform-origin: right;
+	padding: 20px 60px;
+}
+/* default-css END 
+================================== */
+
+.header-area {
+	padding: 30px 0 0;
+	width: 100%;
+	z-index: 99;
+}
+
+.header-btn a {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin-left: auto;
+	width: max-content;
+	text-transform: uppercase;
+	background: var(--textColor);
+	color: #fff;
+	padding: 7px 29px;
+	transition: all 0.3s;
+}
+
+.header-btn a:hover {
+	background: var(--thmColor);
+}
+
+.header-btm {
+	background: var(--thmColor);
+	color: #fff;
+	padding: 22px 0;
+	margin-top: 30px;
+}
+.menu-area nav ul li {
+	list-style: none;
+	display: inline-block;
+}
+
+.menu-area nav ul li a {
+	font-size: 16px;
+	display: inline-block;
+	position: relative;
+	text-transform: uppercase;
+	transition: all 0.3s;
+}
+
+.menu-area nav ul li a:hover {
+	transition: all 0.3s;
+	opacity: 0.5;
+}
+
+.menu-area ul {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 40px;
+}
+
+/* humbergar */
+.humbergar {
+	cursor: pointer;
+	display: block;
+	max-width: 35px;
+	margin-left: auto;
+	height: 30px;
+	display: flex;
+	align-items: center;
+}
+
+.humbergar span,
+.humbergar span:before,
+.humbergar span:after {
+	cursor: pointer;
+	border-radius: 1px;
+	height: 2px;
+	width: 30px;
+	background: var(--thmColor);
+	position: relative;
+	display: block;
+	content: "";
+	transition: all 250ms ease-in-out;
+}
+.humbergar span:before {
+	top: -12px;
+}
+.humbergar span:after {
+	bottom: -9px;
+}
+
+.humbergar.active span {
+	background-color: transparent;
+}
+.humbergar.active span:before {
+	top: -1px;
+	transform: rotate(45deg);
+}
+
+.humbergar.active span:after {
+	bottom: 3px;
+	transform: rotate(-45deg);
+}
+
+/* humbarger END */
+
+/* mobile-menu START */
+.mobile-menu {
+	position: fixed;
+	width: 250px;
+	height: 100vh;
+	background: var(--thmColor);
+	z-index: 99;
+	top: 0;
+	left: 0;
+	transition: 0.3s;
+	margin-left: -400px;
+	padding-top: 65px;
+}
+
+a.schedule-btn {
+	position: absolute;
+	bottom: 11px;
+	text-align: center;
+	width: 90%;
+	background: #fff;
+	padding: 16px 0;
+	text-transform: capitalize;
+	left: 5%;
+	font-size: 14px;
+}
+.siteBar {
+	margin-left: 0;
+}
+.mobile-menu ul#pills-tab {
+	margin-top: 90px;
+	margin-bottom: 35px !important;
+	display: block;
+}
+.mobile-menu nav ul li {
+	list-style: none;
+	display: block;
+}
+
+.mobile-menu nav ul li a {
+	color: #fff;
+	font-size: 16px;
+	line-height: 40px;
+	transition: 0.3s;
+	text-transform: uppercase;
+	padding-left: 20px;
+}
+
+.mobile-menu a.bars {
+	position: absolute;
+	right: 20px;
+	top: 15px;
+	width: 40px;
+	height: 40px;
+	text-align: center;
+	line-height: 40px;
+	border-radius: 50%;
+	font-size: 32px;
+	color: rgb(255, 0, 43);
+}
+
+/* Header section END */
+
+/*============hero Area Start =============*/
+.hero-area {
+	height: 370px;
+	background: var(--textColor);
+	color: #fff;
+	position: relative;
+}
+.hero-bg {
+	position: absolute;
+	right: 0;
+	width: 58%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.hero-content {
+	height: 370px;
+	align-content: center;
+}
+
+.hero-content h2 {
+	font-weight: 200;
+}
+/*============hero Area End =============*/
+
+/*============Provider Area Start =============*/
+
+.Provider-area {
+	padding: 70px 0;
+}
+
+.Provider-content p {
+	font-size: var(--f24);
+	margin-bottom: 30px;
+}
+
+.Provider-content h1 {
+	font-weight: 200;
+	max-width: 690px;
+	margin-inline: auto;
+	margin-bottom: 30px;
+}
+/*============Provider Area End =============*/
+
+/*============service Area Start =============*/
+
+.service-area .row {
+	align-items: center;
+	margin-bottom: 90px;
+}
+.sec-hr {
+	margin-bottom: 80px;
+	margin-top: 0;
+	opacity: 1;
+	border-color: var(--thmColor);
+}
+.sec-title {
+	text-align: center;
+	font-weight: 200;
+	margin-bottom: 80px;
+}
+
+.svc-content.pl-50 {
+	padding-left: 50px;
+}
+
+.svc-content p {
+	font-size: var(--f24);
+}
+
+.svc-content h4 {
+	color: var(--thmColor);
+	margin-bottom: 40px;
+}
+/*============service Area End =============*/
+
+/*============about Area Start =============*/
+
+.about-wrp {
+	height: 530px;
+	background-size: cover;
+	background-position: center;
+}
+
+.about-wrp p {
+	max-width: 524px;
+	font-size: var(--f24);
+}
+
+.about-wrp .container {
+	height: 100%;
+	display: flex;
+	align-items: center;
+	color: #fff;
+}
+
+/*============about Area End =============*/
+
+/*============feedback Area Start =============*/
+
+.feedback-area {
+	background: #0c354f;
+	color: #fff;
+	padding: 90px 0 60px;
+}
+
+.qut {
+	position: absolute;
+	left: 41px;
+	top: -55px;
+}
+
+.feedback-slider .owl-dots {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 5px;
+}
+
+.feedback-slider .owl-dot {
+	width: 15px;
+	height: 15px;
+	border: 2px solid var(--thmColor);
+	border-radius: 50%;
+}
+
+.feedback-slider .owl-dot.active {
+	background: var(--thmColor);
+}
+.feedback-blk {
+	text-align: center;
+	margin-bottom: 50px;
+}
+
+.feedback-blk h4 {
+	font-size: 22px;
+	font-weight: 600;
+}
+
+.feedback-blk p {
+	max-width: 930px;
+	margin-inline: auto;
+	line-height: 2;
+	margin-bottom: 40px;
+	font-size: var(--f18);
+}
+/*============feedback Area End =============*/
+
+/*============ Area Start =============*/
+.pool-content h2 {
+	font-weight: 200;
+	max-width: 800px;
+	margin: auto;
+}
+/*============ Area End =============*/
+
+/*============contact Area Start =============*/
+.contact-area {
+	padding: 115px 0;
+	background-size: cover;
+	background-position: center;
+}
+
+.contact-area a.Submit-btn {
+	width: 120px;
+	height: 50px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin: auto;
+	background: var(--thmColor);
+	color: #fff;
+	margin-top: 50px;
+}
+
+.contact-area a.Submit-btn:hover {
+	background: var(--textColor);
+}
+
+.contact__content {
+	background: #fff;
+	max-width: 850px;
+	margin: auto;
+	padding: 50px;
+}
+
+.contact__content > p {
+	text-align: center;
+	font-size: 14px;
+	max-width: 590px;
+	margin: auto;
+	margin-bottom: 36px;
+}
+
+.contact__content h1 {
+	text-align: center;
+	font-family: "Lora", serif;
+	font-style: italic;
+	font-size: 50px;
+	margin-bottom: 50px;
+}
+
+.input__blk {
+	margin-bottom: var(--f20);
+}
+
+.input__blk textarea {
+	width: 100%;
+	height: 170px;
+	border: 1px solid #000;
+	padding: 10px 20px;
+}
+
+.input__blk input {
+	width: 100%;
+	border: 1px solid #000;
+	height: 48px;
+	padding: 0 20px;
+}
+
+.radio-blk .form-check-input:checked {
+	border: 1px solid #000;
+	background-color: transparent;
+}
+
+.radio-blk p {
+	margin-bottom: 8px;
+}
+
+.radio-blk ul {
+	display: flex;
+	gap: var(--f20);
+}
+
+.dropdown-blk select {
+	height: 50px;
+	border-radius: 0;
+	border-color: #000;
+}
+
+/*============contact Area End =============*/
+
+/*============ Area Start =============*/
+
+/*============ Area End =============*/
+
+/*============ Area Start =============*/
+
+/*============ Area End =============*/
+
+/*============footer Area Start =============*/
+.footer-area {
+	background: #0d3249;
+	padding-top: 70px;
+	color: #ffff;
+}
+
+.footer-area .thm_btn:hover {
+	background: #fff;
+	color: #0d3249;
+}
+
+.footer-mid {
+	border-top: 1px solid #fff;
+	padding: 60px 0;
+	border-bottom: 1px solid #fff;
+}
+
+.footer-content {
+	text-align: center;
+}
+
+.footer-content ul li a {
+	display: block;
+}
+
+.footer-content ul li a:hover {
+	opacity: 0.5;
+}
+
+.footer-content p {
+	font-size: 14px;
+	color: #b8d4e5;
+}
+
+.footer-content h4 {
+	font-weight: 200;
+	margin-bottom: 30px;
+}
+
+.footer-content ul {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 32px;
+}
+.cRight-text {
+	font-size: 14px;
+	padding: 20px 0;
+}
+
+.cRight-text p {
+	margin: 0;
+}
+/*============footer Area End =============*/
